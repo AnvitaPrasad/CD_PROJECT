@@ -1,0 +1,40 @@
+// String and Character Test
+// Testing string and character handling
+
+// Print strings
+print("Hello World");
+print("This is a test");
+print("Compiler Design Project");
+
+// Character literals
+ch = 'A';
+print(ch);
+
+ch2 = 'Z';
+print(ch2);
+
+// Numbers still work
+x = 100;
+y = 200;
+print(x);
+print(y);
+
+// String with numbers
+print("Result:");
+sum = x + y;
+print(sum);
+
+// Mixed output
+print("Testing characters:");
+letter = 'X';
+print(letter);
+
+// Conditional with characters
+if (ch == 65) {
+    print("Character A has ASCII 65");
+}
+
+// More strings
+print("===================");
+print("All tests completed");
+print("===================");

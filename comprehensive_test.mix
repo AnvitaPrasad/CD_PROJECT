@@ -1,0 +1,144 @@
+// COMPREHENSIVE TEST - All Features Demo
+// Multi-Language Unified IR Compiler Test
+
+// ========================================
+// SECTION 1: DATA TYPES & DECLARATIONS
+// ========================================
+
+// C-style explicit declarations
+int num1 = 100;
+int num2 = 200;
+float pi = 3.14159;
+float radius = 5.0;
+
+// Python-style implicit declarations
+x = 42;
+y = 58;
+z = 999;
+
+// ========================================
+// SECTION 2: ARITHMETIC OPERATIONS
+// ========================================
+
+// Basic arithmetic
+sum = num1 + num2;
+difference = num2 - num1;
+product = num1 * 2;
+quotient = num2 / 2;
+
+// Complex expressions
+result = (num1 + num2) * (x - y);
+area = pi * radius;
+
+// Print arithmetic results
+print(sum);
+print(difference);
+print(product);
+print(quotient);
+print(result);
+print(area);
+
+// ========================================
+// SECTION 3: CONDITIONAL STATEMENTS
+// ========================================
+
+// Simple if statement
+if (num1 < num2) {
+    print(1);
+}
+
+// If-else statement
+if (x > y) {
+    print(999);
+} else {
+    print(111);
+}
+
+// Nested conditions
+if (sum > 250) {
+    if (product > 150) {
+        print(888);
+    }
+}
+
+// ========================================
+// SECTION 4: LOOPS
+// ========================================
+
+// While loop - count to 5
+counter = 0;
+while (counter < 5) {
+    print(counter);
+    counter = counter + 1;
+}
+
+// Nested while loop
+i = 0;
+while (i < 2) {
+    j = 0;
+    while (j < 2) {
+        print(j);
+        j = j + 1;
+    }
+    i = i + 1;
+}
+
+// ========================================
+// SECTION 5: RELATIONAL OPERATIONS
+// ========================================
+
+// Equal to
+if (x == 42) {
+    print(7777);
+}
+
+// Not equal
+if (x != y) {
+    print(8888);
+}
+
+// Less than or equal
+if (num1 <= num2) {
+    print(6666);
+}
+
+// Greater than or equal
+if (num2 >= num1) {
+    print(5555);
+}
+
+// ========================================
+// SECTION 6: COMPLEX EXPRESSIONS
+// ========================================
+
+// Multiple operations
+complex1 = num1 + num2 - x + y;
+complex2 = (num1 * 2) + (num2 / 2);
+complex3 = ((x + y) * (num1 - 50)) / 10;
+
+print(complex1);
+print(complex2);
+print(complex3);
+
+// Mixed type operations
+mixed = num1 + pi;
+print(mixed);
+
+// ========================================
+// SECTION 7: VARIABLE UPDATES
+// ========================================
+
+// Increment operations
+x = x + 1;
+print(x);
+
+y = y + 10;
+print(y);
+
+// Decrement operations
+z = z - 9;
+print(z);
+
+// ========================================
+// END OF COMPREHENSIVE TEST
+// ========================================

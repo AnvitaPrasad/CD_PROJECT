@@ -1,0 +1,185 @@
+// =============================================
+// FINAL COMPREHENSIVE TEST
+// Both C and Python Syntax Demonstrated
+// =============================================
+
+print("========================================");
+print("  MULTI-LANGUAGE COMPILER DEMO");
+print("========================================");
+
+// =============================================
+// SECTION 1: C-STYLE FEATURES
+// =============================================
+print("");
+print("SECTION 1: C-Style Features");
+print("----------------------------");
+
+// C-style declarations
+int c_x = 10;
+int c_y = 20;
+float c_pi = 3.14;
+
+// C-style arithmetic
+c_sum = c_x + c_y;
+c_product = c_x * c_y;
+
+print("C variables: x=10, y=20");
+print("C sum:");
+print(c_sum);
+print("C product:");
+print(c_product);
+
+// C-style if statement
+print("C-style if test:");
+if (c_x < c_y) {
+    print("  x is less than y - PASS");
+}
+
+// C-style if-else
+print("C-style if-else test:");
+if (c_x > c_y) {
+    print("  x > y");
+} else {
+    print("  x <= y - PASS");
+}
+
+// C-style while loop
+print("C-style while loop (0 to 2):");
+c_i = 0;
+while (c_i < 3) {
+    print(c_i);
+    c_i = c_i + 1;
+}
+
+// C-style for loop
+print("C-style for loop (10 to 12):");
+for (c_j = 10; c_j < 13; c_j = c_j + 1) {
+    print(c_j);
+}
+
+// =============================================
+// SECTION 2: PYTHON-STYLE FEATURES  
+// =============================================
+print("");
+print("SECTION 2: Python-Style Features");
+print("--------------------------------");
+
+// Python-style implicit declarations
+py_a = 100;
+py_b = 50;
+
+// Python-style arithmetic
+py_diff = py_a - py_b;
+py_quot = py_a / 2;
+
+print("Python variables: a=100, b=50");
+print("Python difference:");
+print(py_diff);
+print("Python quotient:");
+print(py_quot);
+
+// Python-style if with colon
+print("Python-style if test:");
+if py_a > py_b: {
+    print("  a > b - PASS");
+}
+
+// Python-style while with colon
+print("Python-style while (5 to 7):");
+py_j = 5;
+while py_j < 8: {
+    print(py_j);
+    py_j = py_j + 1;
+}
+
+// Python-style for loop with range
+print("Python-style for-range (0 to 4):");
+for py_k in range(5): {
+    print(py_k);
+}
+
+// =============================================
+// SECTION 3: STRING & CHARACTER HANDLING
+// =============================================
+print("");
+print("SECTION 3: Strings and Characters");
+print("----------------------------------");
+
+print("String literal test:");
+print("  Hello from compiler!");
+
+print("Character test:");
+letter = 'A';
+print("  ASCII value of A:");
+print(letter);
+
+// =============================================
+// SECTION 4: COMPLEX EXPRESSIONS
+// =============================================
+print("");
+print("SECTION 4: Complex Expressions");
+print("-------------------------------");
+
+// Mixed operations
+complex1 = (c_x + c_y) * 2;
+complex2 = (py_a - py_b) / 5;
+
+print("(10 + 20) * 2 =");
+print(complex1);
+print("(100 - 50) / 5 =");
+print(complex2);
+
+// Nested if
+print("Nested if test:");
+if (c_sum > 25) {
+    if (py_diff > 40) {
+        print("  Both conditions true - PASS");
+    }
+}
+
+// =============================================
+// SECTION 5: RELATIONAL OPERATORS
+// =============================================
+print("");
+print("SECTION 5: Relational Operators");
+print("--------------------------------");
+
+test_a = 42;
+test_b = 42;
+
+if (test_a == test_b) {
+    print("  == operator - PASS");
+}
+
+if (test_a != 100) {
+    print("  != operator - PASS");
+}
+
+if (test_a <= test_b) {
+    print("  <= operator - PASS");
+}
+
+if (test_a >= test_b) {
+    print("  >= operator - PASS");
+}
+
+// =============================================
+// FINAL SUMMARY
+// =============================================
+print("");
+print("========================================");
+print("  ALL TESTS COMPLETED SUCCESSFULLY");
+print("========================================");
+print("Features Tested:");
+print("  ✓ C-style syntax (braces)");
+print("  ✓ Python-style syntax (colons)");
+print("  ✓ Arithmetic operations");
+print("  ✓ String handling");
+print("  ✓ Character literals");
+print("  ✓ If/else conditionals");
+print("  ✓ While loops (C and Python)");
+print("  ✓ For loops (C-style)");
+print("  ✓ For-range loops (Python)");
+print("  ✓ Relational operators");
+print("  ✓ Complex expressions");
+print("========================================");

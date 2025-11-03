@@ -1,0 +1,20 @@
+# Compiled Object Files
+*.o
+
+# Generated Source Files
+lex.yy.c
+parser.tab.c
+parser.tab.h
+
+# Executable
+compiler
+
+# macOS
+.DS_Store
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/

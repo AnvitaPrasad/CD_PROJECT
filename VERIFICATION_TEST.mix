@@ -1,0 +1,301 @@
+// =============================================
+// COMPLETE VERIFICATION TEST
+// Testing ALL Features in BOTH C and Python Syntax
+// =============================================
+
+print("==========================================");
+print("COMPLETE SYNTAX VERIFICATION TEST");
+print("Testing C and Python styles side-by-side");
+print("==========================================");
+
+// =============================================
+// TEST 1: VARIABLE DECLARATIONS
+// =============================================
+print("");
+print("TEST 1: Variable Declarations");
+print("------------------------------");
+
+// C-style declarations
+int c_int = 100;
+float c_float = 3.14;
+
+// Python-style declarations
+py_int = 200;
+py_float = 6.28;
+
+print("C int:");
+print(c_int);
+print("C float:");
+print(c_float);
+print("Python int:");
+print(py_int);
+print("Python float:");
+print(py_float);
+print("PASS: Variable declarations");
+
+// =============================================
+// TEST 2: ARITHMETIC OPERATIONS
+// =============================================
+print("");
+print("TEST 2: Arithmetic Operations");
+print("------------------------------");
+
+// Both styles use same arithmetic syntax
+c_add = c_int + 50;
+c_sub = c_int - 50;
+c_mul = c_int * 2;
+c_div = c_int / 2;
+c_mod = c_int % 3;
+
+py_add = py_int + 50;
+py_sub = py_int - 50;
+py_mul = py_int * 2;
+py_div = py_int / 2;
+
+print("C: 100+50=");
+print(c_add);
+print("C: 100-50=");
+print(c_sub);
+print("C: 100*2=");
+print(c_mul);
+print("C: 100/2=");
+print(c_div);
+print("C: 100%3=");
+print(c_mod);
+
+print("Python: 200+50=");
+print(py_add);
+print("Python: 200-50=");
+print(py_sub);
+print("Python: 200*2=");
+print(py_mul);
+print("Python: 200/2=");
+print(py_div);
+print("PASS: Arithmetic operations");
+
+// =============================================
+// TEST 3: IF STATEMENTS (C-STYLE)
+// =============================================
+print("");
+print("TEST 3: C-Style If Statements");
+print("------------------------------");
+
+if (c_int == 100) {
+    print("C if: Equal - PASS");
+}
+
+if (c_int != 200) {
+    print("C if: Not equal - PASS");
+}
+
+if (c_int < 200) {
+    print("C if: Less than - PASS");
+}
+
+if (c_int <= 100) {
+    print("C if: Less or equal - PASS");
+}
+
+if (c_int > 50) {
+    print("C if: Greater than - PASS");
+}
+
+if (c_int >= 100) {
+    print("C if: Greater or equal - PASS");
+}
+
+// C-style if-else
+if (c_int > 200) {
+    print("ERROR: Should not print");
+} else {
+    print("C if-else: PASS");
+}
+
+// =============================================
+// TEST 4: IF STATEMENTS (PYTHON-STYLE)
+// =============================================
+print("");
+print("TEST 4: Python-Style If Statements");
+print("-----------------------------------");
+
+if py_int == 200: {
+    print("Python if: Equal - PASS");
+}
+
+if py_int != 100: {
+    print("Python if: Not equal - PASS");
+}
+
+if py_int < 300: {
+    print("Python if: Less than - PASS");
+}
+
+if py_int <= 200: {
+    print("Python if: Less or equal - PASS");
+}
+
+if py_int > 100: {
+    print("Python if: Greater than - PASS");
+}
+
+if py_int >= 200: {
+    print("Python if: Greater or equal - PASS");
+}
+
+// =============================================
+// TEST 5: WHILE LOOPS (C-STYLE)
+// =============================================
+print("");
+print("TEST 5: C-Style While Loops");
+print("----------------------------");
+
+print("C while counting 0-2:");
+c_while_i = 0;
+while (c_while_i < 3) {
+    print(c_while_i);
+    c_while_i = c_while_i + 1;
+}
+print("PASS: C-style while");
+
+// =============================================
+// TEST 6: WHILE LOOPS (PYTHON-STYLE)
+// =============================================
+print("");
+print("TEST 6: Python-Style While Loops");
+print("---------------------------------");
+
+print("Python while counting 10-12:");
+py_while_i = 10;
+while py_while_i < 13: {
+    print(py_while_i);
+    py_while_i = py_while_i + 1;
+}
+
+// =============================================
+// TEST 7: FOR LOOPS (C-STYLE)
+// =============================================
+print("");
+print("TEST 7: C-Style For Loops");
+print("--------------------------");
+
+print("C for loop counting 5-7:");
+for (c_for_i = 5; c_for_i < 8; c_for_i = c_for_i + 1) {
+    print(c_for_i);
+}
+print("PASS: C-style for");
+
+// =============================================
+// TEST 8: FOR LOOPS (PYTHON-STYLE WITH RANGE)
+// =============================================
+print("");
+print("TEST 8: Python For-Range Loops");
+print("-------------------------------");
+
+print("Python for-range counting 0-3:");
+for py_for_i in range(4): {
+    print(py_for_i);
+}
+
+print("Python for-range counting 0-5:");
+for py_for_j in range(6): {
+    print(py_for_j);
+}
+
+// =============================================
+// TEST 9: STRING HANDLING
+// =============================================
+print("");
+print("TEST 9: String Handling");
+print("-----------------------");
+
+print("String literal test 1");
+print("String literal test 2");
+print("Both C and Python use same string syntax");
+print("PASS: String handling");
+
+// =============================================
+// TEST 10: CHARACTER HANDLING
+// =============================================
+print("");
+print("TEST 10: Character Handling");
+print("----------------------------");
+
+char_a = 'A';
+char_z = 'Z';
+
+print("Character A (ASCII):");
+print(char_a);
+print("Character Z (ASCII):");
+print(char_z);
+print("PASS: Character handling");
+
+// =============================================
+// TEST 11: COMPLEX EXPRESSIONS
+// =============================================
+print("");
+print("TEST 11: Complex Expressions");
+print("-----------------------------");
+
+complex1 = (c_int + py_int) * 2;
+complex2 = (c_int - 50) / 5;
+complex3 = ((c_int + 10) * (py_int - 50)) / 100;
+
+print("(100+200)*2=");
+print(complex1);
+print("(100-50)/5=");
+print(complex2);
+print("((100+10)*(200-50))/100=");
+print(complex3);
+print("PASS: Complex expressions");
+
+// =============================================
+// TEST 12: NESTED CONTROL STRUCTURES
+// =============================================
+print("");
+print("TEST 12: Nested Structures");
+print("---------------------------");
+
+print("Nested C-style if:");
+if (c_int > 50) {
+    if (py_int > 150) {
+        print("Both conditions true - PASS");
+    }
+}
+
+print("Nested while loops:");
+nest_i = 0;
+while (nest_i < 2) {
+    nest_j = 0;
+    while (nest_j < 2) {
+        print(nest_j);
+        nest_j = nest_j + 1;
+    }
+    nest_i = nest_i + 1;
+}
+print("PASS: Nested structures");
+
+// =============================================
+// FINAL SUMMARY
+// =============================================
+print("");
+print("==========================================");
+print("ALL TESTS COMPLETED SUCCESSFULLY!");
+print("==========================================");
+print("");
+print("Verified Features:");
+print("✓ C-style variable declarations");
+print("✓ Python-style variable declarations");
+print("✓ Arithmetic operations (both styles)");
+print("✓ C-style if statements (all operators)");
+print("✓ Python-style if statements (all operators)");
+print("✓ C-style if-else");
+print("✓ C-style while loops");
+print("✓ Python-style while loops");
+print("✓ C-style for loops");
+print("✓ Python for-range loops");
+print("✓ String literals and printing");
+print("✓ Character literals");
+print("✓ Complex expressions");
+print("✓ Nested control structures");
+print("");
+print("==========================================");

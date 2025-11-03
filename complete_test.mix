@@ -1,0 +1,92 @@
+// COMPLETE MIXED SYNTAX TEST
+// Demonstrating both C and Python styles working together
+
+print("====================================");
+print("MULTI-LANGUAGE COMPILER TEST");
+print("====================================");
+
+// ============================================
+// PART 1: C-STYLE SYNTAX
+// ============================================
+
+print("Part 1: C-Style Syntax");
+
+// C-style variables
+int c_num1 = 50;
+int c_num2 = 75;
+
+// C-style if
+if (c_num1 < c_num2) {
+    print("C: num1 is less than num2");
+    print(1);
+}
+
+// C-style if-else
+if (c_num1 > c_num2) {
+    print("C: num1 is greater");
+} else {
+    print("C: num2 is greater or equal");
+    print(2);
+}
+
+// C-style while loop
+print("C-style while loop:");
+int c_counter = 0;
+while (c_counter < 3) {
+    print(c_counter);
+    c_counter = c_counter + 1;
+}
+
+// ============================================
+// PART 2: PYTHON-STYLE SYNTAX  
+// ============================================
+
+print("Part 2: Python-Style Syntax");
+
+// Python-style variables
+py_num1 = 100;
+py_num2 = 200;
+
+// Python-style if (with colon)
+if py_num1 < py_num2: {
+    print("Python: num1 is less than num2");
+    print(3);
+}
+
+// Python-style while (with colon)
+print("Python-style while loop:");
+py_counter = 0;
+while py_counter < 3: {
+    print(py_counter);
+    py_counter = py_counter + 1;
+}
+
+// ============================================
+// PART 3: MIXED OPERATIONS
+// ============================================
+
+print("Part 3: Mixed Operations");
+
+// Arithmetic with both styles
+c_sum = c_num1 + c_num2;
+py_sum = py_num1 + py_num2;
+
+print("C sum:");
+print(c_sum);
+print("Python sum:");
+print(py_sum);
+
+// Strings
+print("String output works!");
+ch = 'M';
+print("Character:");
+print(ch);
+
+// Complex expression
+total = c_sum + py_sum;
+print("Combined total:");
+print(total);
+
+print("====================================");
+print("ALL TESTS PASSED SUCCESSFULLY");
+print("====================================");

@@ -1,0 +1,7 @@
+// Simple test file
+int a = 10;
+int b = 20;
+int sum = a + b;
+x = 5;
+y = 15;
+result = x + y;
